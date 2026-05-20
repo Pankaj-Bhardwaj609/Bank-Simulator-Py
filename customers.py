@@ -214,6 +214,7 @@ def main():
         create_database()
         connection = create_connection()
         create_customer_table(connection)
+        Bank.show_welcome("Simulator")
 
         while True:
             show_menu()
@@ -228,7 +229,7 @@ def main():
             elif choice == "4":
                 show_customer_balance(connection)
             elif choice == "5":
-                print("Thank you for using Bank Simulator.")
+                print("Thank you for using State Bank of India Simulator.")
                 break
             else:
                 print("Invalid choice. Please try again.")

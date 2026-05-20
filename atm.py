@@ -1,5 +1,6 @@
 from mysql.connector import Error
 
+from Bank import Bank
 from customers import (
     create_connection,
     create_customer_table,
@@ -49,6 +50,7 @@ def main():
         create_database()
         connection = create_connection()
         create_customer_table(connection)
+        Bank.show_welcome("ATM")
         account = login(connection)
 
         if account is None:

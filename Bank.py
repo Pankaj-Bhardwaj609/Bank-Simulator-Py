@@ -4,6 +4,13 @@ class Bank:
     ifsc = "SBIN0001234"
     phone = 1234567890
 
+    @classmethod
+    def show_welcome(cls, service_name="Bank"):
+        print(f"\nWelcome to {cls.Bname} {service_name}")
+        print(f"Branch: {cls.branch}")
+        print(f"IFSC: {cls.ifsc}")
+        print(f"Phone: {cls.phone}")
+
     def __init__(self, name, acc_no, balance):
         self.name = name
         self.acc_no = acc_no
