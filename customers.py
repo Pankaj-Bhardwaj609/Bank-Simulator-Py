@@ -1,7 +1,7 @@
 import mysql.connector
 from mysql.connector import Error
 
-from Bank import Bank
+from Bank_framework import Bank
 
 
 DB_CONFIG = {

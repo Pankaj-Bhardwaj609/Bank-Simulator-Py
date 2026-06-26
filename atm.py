@@ -1,6 +1,6 @@
 from mysql.connector import Error
 
-from Bank import Bank
+from Bank_framework import Bank
 from customers import (
     create_connection,
     create_customer_table,
