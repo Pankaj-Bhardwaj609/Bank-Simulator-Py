@@ -17,7 +17,7 @@ Use this project from the terminal to:
 
 ```text
 Bank Simulator/
-├── Bank.py        # Bank account class and balance logic
+├── Bank_framework.py        # Bank account class and balance logic
 ├── customers.py   # Customer creation, MySQL connection, and admin menu
 ├── atm.py         # ATM menu for customer transactions
 └── readme.md      # Project guide
@@ -25,11 +25,11 @@ Bank Simulator/
 
 ## How The Files Work Together
 
-`Bank.py` contains the main `Bank` class. It handles account behavior like deposit, withdraw, balance update, and show balance.
+`Bank_framework.py` contains the main `Bank` class. It handles account behavior like deposit, withdraw, balance update, and show balance.
 
 `customers.py` connects to MySQL, creates the database/table, adds customers, searches customers by account number, and updates balances.
 
-`atm.py` uses functions from `customers.py` and balance methods from `Bank.py`. It lets a customer log in with an account number and use ATM options.
+`atm.py` uses functions from `customers.py` and balance methods from `Bank_framework.py`. It lets a customer log in with an account number and use ATM options.
 
 ## Requirements
 
@@ -167,7 +167,7 @@ User enters account number
         |
 customers.py searches customer in MySQL
         |
-Bank.py creates a Bank object
+Bank_framework.py creates a Bank object
         |
 Deposit / Withdraw / Show Balance runs
         |
